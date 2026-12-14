@@ -77,6 +77,10 @@ Overall design and match with the provided mockup
 /************* Main styles******************
 *******************************************/
 
+*{
+    box-sizing: border-box;
+}
+
 .container{
     max-width: 1200px;
     font-size: 16px;
@@ -88,12 +92,16 @@ body{
     line-height: 1;
 }
 
+/************* Header and navigation ******************
+*******************************************/
+
+
 header{
     background-color:#c78c06; 
 }
 
 .logo{
-    margin-left: 10px;
+    background-color: #c78c06;
 }
 
 ul{
@@ -102,9 +110,7 @@ ul{
     padding: 0;
     width: 200;
     list-style-type: none;
-    background-color:#222;
-    
-
+  
 }
 
 li a{
@@ -115,21 +121,130 @@ li a{
     align-items: center;
     padding: 20px;
 }
-
+nav {
+    background-color:#222;
+    padding: 1em;
+}
 .nav-active{
     background-color:#c78c06;
     color: #222;
-    margin: 10px;
+
 }
 
-form{
+/* search bar styling */
+
+nav form{
     background-color: #222;
-    padding: 10px;
+    display: flex;
+}
+
+nav input{
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: none;
+    border-radius: 1px;;
 
 }
 
-#site-search{
-    width: 90%;
-    padding: 8px;
+/*trying to figure out how to add the magnified glass icon*/
+
+nav button{
+    background-color: #222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 8px 12px;
+    cursor: pointer;
+
+}
+
+/************* Hero section ******************
+*******************************************/
+/* i'm using the banner image as a background-style image
+The dark overly helps the white text stand out */
+
+
+#hero{
+    position: relative;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    background-color: #222;
+}
+
+#hero img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+}
+
+#hero .container{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin:0;
+    padding: 25px 15px;
+
+ /* ia prompt:  i want to create a dark, semi-transparent background overlay for the text in my website's hero section */  
+    background-color: rgba(34, 34, 34, 0.8);
+    color: white;
+    
+}
+
+#hero h1{
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#hero p{
+    font-size: 13px;
+}
+
+/*styling this button i realized i can keep consistenci on the rest of the buttons throughout the website */
+
+.button{
+    display: inline-block;
+    background-color: #c78c06;
+    color: #222;
+    padding: 14px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight:400;
+}
+
+/* this was not asked, but wanted to add a color hover on the buttons */
+
+.button:hover {
+    background-color: #ffe6ac;
+}
+
+/************* About Us ******************
+*******************************************/
+
+#about{
+    background-color: #ffe6ac;
+    padding: 20px 15px;
+}
+
+#about img{
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+#about h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#about p{
+    font-size: 13px;
+    margin-top: 13px;
 }
 

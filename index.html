@@ -15,11 +15,13 @@
          <!--i'm using container class to classify each section in containers-->
         <nav class="container-1">
 
-            <img src="images/logo.png" class="logo" alt="Three Star Media Logo">
+            <div class="logo">
+            <img src="images/logo.png" alt="Three Star Media Logo">
+            </div>
 
            <ul>
             <!-- list added to define individual item-->
-                <li><a href="#home" class="nav-active">Home</a></li>
+                <li><a href="#hero" class="nav-active">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#team">Team</a></li>
@@ -29,13 +31,14 @@
             <!--form added for user input-->
             <form>
                 <input type="search" id="site-search" placeholder="Search">
-                <button type="submit">🔍</button>
+                <button type="submit">search</button>
             </form>
         </nav>
     </header>
 
         <!--section with id added for home page, hero-->
         <section id="hero">
+            <img src="images/main-banner.jpg" alt="main-banner">
             <div class="container">
                 <h1>Welcome to Three Star Media</h1>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia libero velit quam! Beatae libero molestiae, fugit nulla architecto amet maiores blanditiis. Velit, ratione deserunt repellendus dolor cumque nemo dignissimos. Sit.</p>
@@ -49,16 +52,18 @@
             <!--section with id added for about us-->
         <section id="about">
 
+             <!-- Image added to create a two-column layout on desktop -->
+             <img src="images/about-us.jpg" alt="Three Star Media office">
+
             <!--first div added for banner-->
-            <div>
-                <img src="images/main-banner.jpg" alt="about us main banner">
 
                 <div>
                     <h2>About Us</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat facere. Officiis inventore voluptas ea harum officia quisquam labore aut vel? Laborum aspernatur impedit earum magni. Nobis quibusdam, inventore laboriosam ullam quis voluptas eveniet corrupti iure at velit ducimus porro exercitationem nostrum earum consequatur eius dolores eos suscipit dignissimos. Quis!</p>
-                    <p>Cumque repellat ipsa, dolorem fuga ut alias. Minima maiores placeat nihil eos voluptatibus nam ipsa culpa quae aliquid ullam voluptatum accusamus beatae voluptas ab molestiae cupiditate, possimus blanditiis nobis adipisci! Veritatis velit, voluptatum illo corrupti in provident repudiandae, nobis reiciendis ducimus repellat, rem dolore facere accusamus. Non sit quam magnam?</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat facere. Officiis inventore voluptas ea harum officia quisquam labore aut vel? Laborum aspernatur impedit earum magni. </p>
+                    
+                    <p>Cumque repellat ipsa, dolorem fuga ut alias. Minima maiores placeat nihil eos voluptatibus nam ipsa culpa quae aliquid ullam voluptatum accusamus beatae voluptas ab molestiae cupiditate, possimus blanditiis nobis adipisci! </p>
                 </div>
-            </div>
+        
         </section>
 
         <!--Section added for main content in the page-->
@@ -117,7 +122,7 @@
         </section>
 
         <!--Team members, third section in page -->
-        <section class="team">
+        <section class="team" id="team">
             <div class="container">
                 <h2>Our Team</h2>
                 <!--Class added to indentify team members-->
@@ -142,31 +147,56 @@
         </section>
 
         <!--Contact Us container-->
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <div class="contact">
+        <section id="contact" class="container">
 
-            <!--Contact form-->
+        <h2>Contact Us</h2>
 
-                <h2>Send us a message</h2>
-                <form>
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" name="name">
+        <!-- Form and map will sit side by side on desktop -->
+        <div class="contact-layout">
 
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email">
+        <!-- Contact form -->
+        <div class="contact">
 
-                    <label for="message">Message</label>
-                    <textarea name="message" id="message"></textarea>
+            <h2>Send us a message</h2>
 
-                <!--Button to send info-->
-                    <button type="submit">Send</button>
-                </form>
-            </div>
-         </section>
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message"></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+
+        </div>
+
+        <!-- Location / Google Maps -->
+        <div class="location">
+
+            <h2>Location</h2>
+
+            <iframe class="maps"
+                src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.9903372572976!2d-75.76017908815273!3d45.349007320951884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salgonquin%20college!5e0!3m2!1sen!2sca!4v1795626347111!5m2!1sen!2sca"
+                width="600"
+                height="450"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
 
             <!--embedding location table-->
-        <section>
+            <!--adding class to hours section-->
+        <section class="hours container">
             <h2>Hours of operation</h2>
             <table>
                 <tr>
@@ -186,13 +216,6 @@
             </table>
 
             </section>
-        <section>
-            <!--embedding maps from Google Maps--> 
-            <h2>Location</h2>
-            <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.9903372572976!2d-75.76017908815273!3d45.349007320951884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salgonquin%20college!5e0!3m2!1sen!2sca!4v1795626347111!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    
-        
-        </section>
 
      </main>
 
