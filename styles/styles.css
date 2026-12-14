@@ -248,3 +248,111 @@ The dark overly helps the white text stand out */
     margin-top: 13px;
 }
 
+/************* Our services ******************
+*******************************************/
+
+/* i'm using grid property here so the service cards to adjust depending on screen size */
+
+#services {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+#services h3{
+    grid-column: 1 / -1;
+    font-size: 28px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+#services div{
+    background-color: #ffe6ac;
+}
+
+/* all service images will have the same height to keep a balanced look, 
+following the prototype */
+
+#services img{
+    width: 100%;
+    height: 200px;
+    /* this property makes the image fit in all the screen  */
+    object-fit: cover;
+}
+
+#services h2,
+#services h3 {
+    font-size: 20px;
+    margin: 12px 12px 8px;
+}
+
+#services p {
+    font-size: 13px;
+    padding: 0 12px;
+    margin-top: 20px;
+}
+
+#services .button {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 12px;
+    font-weight: 400;
+}
+
+/************* Our vision ******************
+*******************************************/
+/* this section is different from the others.
+the image will cover the background */
+
+.vision{
+    position: relative;
+    background-color: #222;
+    color: white;
+    padding: 25px 0;
+    overflow: hidden;
+}
+
+.vision .container{
+    position: relative;
+    z-index: 1;
+    margin-left: 12px;
+}
+
+.vision img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.vision h3 {
+    font-size: 23px;
+    font-weight: bold;
+
+}
+
+.vision p{
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.vision .button{
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06;
+    padding: 25px;
+    
+}
+
+
+
+
+
+
