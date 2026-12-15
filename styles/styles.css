@@ -259,6 +259,8 @@ The dark overly helps the white text stand out */
     gap: 15px;
     padding-top: 25px;
     padding-bottom: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
 #services h3{
@@ -313,14 +315,12 @@ the image will cover the background */
     position: relative;
     background-color: #222;
     color: white;
-    padding: 25px 0;
     overflow: hidden;
 }
 
 .vision .container{
     position: relative;
-    z-index: 1;
-    margin-left: 12px;
+    z-index: 1;   
 }
 
 .vision img{
@@ -333,23 +333,78 @@ the image will cover the background */
 }
 
 .vision h3 {
+    
+    padding: 10px;
+    padding-top: 35px;
     font-size: 23px;
     font-weight: bold;
+    
 
 }
 
 .vision p{
+    padding: 10px 10px;
     font-size: 13px;
-    margin-top: 20px;
+    
 }
 
 .vision .button{
+    
     background-color: #222;
     color: white;
     border: 1px solid #c78c06;
     padding: 25px;
-    
+    margin: 10px 10px;    
 }
+
+/************* Our team ******************
+*******************************************/
+ /* team section applies same style to both members*/
+
+.team {
+    padding-top: 35px;
+}
+
+.team .container h2{
+    font-size: 32px;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+
+.team-member {
+    background-color: #ffe6ac;
+    margin-bottom: 15px;
+}
+
+.team-member img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.team-member h2{
+    font-size: 22px;
+    margin: 12px 20px 0;
+}
+
+.team-member h3{
+    font-size: 20px;
+    margin: 10px 20px 0;
+    font-weight: bold;
+}
+
+.team-member hr {
+    border: none;
+    border: 1px solid #c78c06;
+    margin: 12px;
+}
+
+.team-member p{
+    font-size: 13px;
+    padding: 0 12px 15px;
+}
+
+
 
 
 
