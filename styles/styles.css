@@ -155,8 +155,11 @@ nav button{
     border: 1px solid #c78c06;
     padding: 8px 12px;
     cursor: pointer;
+    background-image: url(images/search-icon.png);
 
 }
+/* i realized we have the icon in the images folder.
+ia prompt: how to add an icon symbol having the png image */
 
 /************* Hero section ******************
 *******************************************/
@@ -201,7 +204,7 @@ The dark overly helps the white text stand out */
 }
 
 #hero p{
-    font-size: 13px;
+    font-size: 16px;
 }
 
 /*styling this button i realized i can keep consistenci on the rest of the buttons throughout the website */
@@ -213,7 +216,7 @@ The dark overly helps the white text stand out */
     padding: 14px 20px;
     text-decoration: none;
     margin-top: 10px;
-    font-size: 14px;
+    font-size: 16px;
     font-weight:400;
 }
 
@@ -244,7 +247,7 @@ The dark overly helps the white text stand out */
 }
 
 #about p{
-    font-size: 13px;
+    font-size: 16px;
     margin-top: 13px;
 }
 
@@ -263,11 +266,11 @@ The dark overly helps the white text stand out */
     padding-right: 15px;
 }
 
-#services h3{
+#services h2, h3{
+    /* using grid properties as we learned in your classes*/
     grid-column: 1 / -1;
-    font-size: 28px;
     margin-bottom: 0;
-    font-weight: bold;
+    font-weight: bold;  
 }
 
 #services div{
@@ -285,13 +288,13 @@ following the prototype */
 }
 
 #services h2,
-#services h3 {
-    font-size: 20px;
-    margin: 12px 12px 8px;
+#services h3{
+    font-size: 32px;
+    margin: 12px 10px 8px;
 }
 
 #services p {
-    font-size: 13px;
+    font-size: 16px;
     padding: 0 12px;
     margin-top: 20px;
 }
@@ -344,7 +347,7 @@ the image will cover the background */
 
 .vision p{
     padding: 10px 10px;
-    font-size: 13px;
+    font-size: 16px;
     
 }
 
@@ -362,7 +365,11 @@ the image will cover the background */
  /* team section applies same style to both members*/
 
 .team {
+ /* i added paddings here beacuse i realized this section has a kinda border, same as the services*/   
     padding-top: 35px;
+    padding-bottom: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
 .team .container h2{
@@ -385,26 +392,552 @@ the image will cover the background */
 .team-member h2{
     font-size: 22px;
     margin: 12px 20px 0;
+    margin-right: 40px;
 }
 
 .team-member h3{
     font-size: 20px;
-    margin: 10px 20px 0;
+    margin-left: 20px;
+    margin-top:-7px ;
     font-weight: bold;
+    border-bottom: 2px solid #c78c06; margin-right: 20px; 
 }
 
-.team-member hr {
-    border: none;
-    border: 1px solid #c78c06;
-    margin: 12px;
-}
 
 .team-member p{
-    font-size: 13px;
+    margin-top: 15px;
+    font-size: 16px;
     padding: 0 12px 15px;
+    text-indent: 10;
+}
+
+/************* Contact Us ******************
+*******************************************/
+
+#contact{
+    padding: 20px 15px;
+}
+
+#contact h2{
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#contact h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact label{
+    font-size: 15px;
+}
+
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    font-family: inherit;
+    border-radius: 2px;
+}
+
+.contact textarea{
+    min-height: 100px;
+    /* as this is a mobile version i opted for a vertial resize, hopefully it works */
+    resize: vertical;
+}
+
+.contact button {
+    align-self: flex-start;
+    margin-top: 8px;
+    background-color: #222;
+    color: #c78c06;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/************* Hours of Operation ******************
+*******************************************/
+
+
+.hours h2{
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+table{
+    width: 100%;
+    font-size: 16px;
+}
+
+th,
+td{
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+th{
+    background-color: #ffe6ac;
+    text-align: center;
+}
+
+/************* Location / Google Maps ******************
+*******************************************/
+
+.location h2{
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+.maps{
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* I tried making some adjustments in hmtl, but I modified them back,
+i want the sections to appear vertically,
+   following the order I arranged /*
+
+/************* Footer ******************
+*******************************************/
+
+footer{
+    background-color: #222;
+    color: #c78c06;
+    padding: 20px 15px;
+    font-size: 16px;
+}
+
+footer p{
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+footer a{
+    color: #c78c06;
+}
+
+/************* DESKTOP VERSION 
+ 760 AND ABOVE ******************
+*******************************************/
+
+/* now, i'm changing the layout for larger screens,
+instead of stacking everything vertically, 
+i can use horizontal space */
+
+@media screen and (min-width: 760px){
+
+    /************* Navigation ******************
+*******************************************/
+    header {
+        background-color: #222;
+        padding: 15px 10em;
+    }
+
+    .container-1{
+        margin 0 auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .logo {
+        width: auto;
+    }
+
+    .logo img{
+        width: 98px;
+        margin: 0;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        margin-left: 40px;
+    
+    }
+
+    nav li{
+        width: auto;
+    }
+
+    nav li a{
+        color: #c78c06;
+        text-decoration: none;
+        padding: 20px 40px;
+       
+    }
+
+    nav form{
+        display: flex;
+        width: 220px
+    }
+
+
+    /************* Hero section ******************
+*******************************************/
+
+#hero{
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background-color: #222;
+}
+
+#hero img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#hero .container{
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px 50px;
+    background-color: rgba(34, 34, 34, 0.8);
+    color: white;
+}
+
+#hero h1{
+    font-size: 65px;
+    line-height: 1.55;
+    margin-bottom: 20px;
+    max-width: 950px;
+}
+
+#hero p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#hero .button {
+    display: inline-block;
+    background-color: #c78c06;
+    color: #222;
+    padding: 35px;
+    margin-top: 5px;
+    text-decoration: none;
 }
 
 
+/************* About Us ******************
+*******************************************/
+
+#about{
+    background-color: #ffe6ac;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 170px 15px;
+   
+}
+
+#about img{
+    width: 35%;
+    height: auto;
+    margin: 0;
+    object-fit: cover;
+}
+
+#about div{
+    flex: 1;
+}
+
+#about h2{
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+#about p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/************* Our Services ******************
+*******************************************/
+
+/* using grid helps me organize the service card into two
+rows with different column sizes */
+
+#services {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+#services h3{
+    grid-column: 1 / -1;
+    font-size: 28px;
+    margin-bottom: 0;
+}
+
+/* the first two services are wider,
+while the remaining three are in the second 
+row so i'm using nth-of-type */
+
+#services div:nth-of-type(1),
+#services div:nth-of-type(2) {
+    grid-column: span 3;
+}
+
+#services div:nth-of-type(3),
+#services div:nth-of-type(4),
+#services div:nth-of-type(5) {
+    grid-column: span 2;
+}
+
+#services img{
+    width: 100%;
+    object-fit: cover;
+}
+
+#services h2,
+#services h3{
+    font-size: 25px;
+}
+
+#services p {
+    font-size: 16px;
+}
+
+#services .button{
+    padding: 25px;
+    width: 80%;
+    font-size: 16px;
+}
+
+/************* Our vision ******************
+*******************************************/
+
+/* this section is pretty similar in the mobile version */
+
+.vision {
+    min-height: 200px;
+    background-color: white;
+}
+
+.vision .container{
+    max-width: 1450px;
+    padding: 20px;
+    padding-left: 110px;
+
+}
+
+.vision img{
+    position: absolute;
+     width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.vision h2 {
+    font-size: 24px;
+}
+
+.vision p {
+    max-width: 1240px;
+    font-size: 16px;
+}
+
+.vision .button{
+    padding: 20px 30px;
+    
+}
+
+/************* Our team ******************
+*******************************************/
+
+.team .container{
+    max-width: 1200px;
+}
+
+.team .container h2{
+    font-size: 28px;
+}
+
+/* i'm using a two-column grid to alternate 
+the photosand information for each member */
+
+.team-member {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    margin-bottom: 0;
+}
+
+.team-member img{
+    grid-column: 1;
+    grid-row: 1 / 5;
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    object-fit: cover;
+}
+
+.team-member h2,
+.team-member h3,
+.team-member p {
+    grid-column: 2;
+}
+
+
+.team-member h2{
+    margin-top: 15px;
+    font-size: 20px;
+
+}
+
+.team-member h3{
+    font-size: 20px;
+    border-bottom: 2px solid #c78c06; margin-right: 20px;
+}
+
+.team-member p {
+    font-size: 16px;
+    line-height: 1.5;
+    
+}
+
+/*for the second team member, i reverse
+the img and text using grid to create the alternate layout */
+
+.team-member:nth-of-type(2) img{
+    grid-column: 2;
+    grid-row: 1 / 5;
+}
+
+/* and using nth-of-type to target the elements i need */
+.team-member:nth-of-type(2) h2,
+.team-member:nth-of-type(2) h3,
+.team-member:nth-of-type(2) hr,
+.team-member:nth-of-type(2) p {
+    grid-column: 1;
+}
+
+/************* Contact Us  ******************
+*******************************************/
+
+
+
+#contact {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 25px;
+}
+
+#contact h2{
+    font-size: 28px;
+}
+
+/* here, the form and map sit beside, so 
+im using grid columns */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 15px;
+}
+
+.contact {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-width: none;
+}
+
+.location{
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    max-width: none;
+}
+
+.contact h2,
+.location h2{
+    font-size: 20px;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+}
+
+.maps {
+    width: 100%;
+    height: 300px;
+}
+
+/************* Hours of operation  ******************
+*******************************************/
+
+/* this container goes underneath the form and map,
+using the full available width */
+
+.hours {
+    grid-column: 1 /-1;
+    grid-row: 2;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 15px 0;
+}
+
+.hours h2{
+    font-size: 20px;
+}
+.table {
+    width: 80%;
+}
+
+/************* Footer  ******************
+*******************************************/
+
+footer {
+    padding: 20px 0;
+}
+
+footer .container{
+    
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+
+
+}
 
 
 
